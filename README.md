@@ -9,6 +9,10 @@ Use [Operate a service in SCOIFA Lab](scoifa-lab/README.md) to build a NixOS
 VM, diagnose a stopped web service, and test and roll back a configuration
 change in a disposable guest.
 
+Use [Verify SSH access on a private link](operator-access/README.md) to check
+a guest’s host identity, authorize a temporary key and recover a stopped
+SSH service in two disposable NixOS guests.
+
 The workshop backlog covers Linux, Git and GitHub, Nix and NixOS, networking,
 self-hosting, systems administration, and open-source contribution. Exercises
 should run on a learner’s own computer wherever possible.
