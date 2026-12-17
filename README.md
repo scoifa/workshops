@@ -29,6 +29,9 @@ SSH service in two disposable NixOS guests.
 Use [Learn IPv4 loopback and subnet prefixes](ip-addresses/README.md) to
 practice classifying sample addresses before running a local listener.
 
+Use [Restore one restic snapshot and verify it](restic-restore/README.md) to
+practice checking synthetic recovery evidence.
+
 The workshop backlog covers Linux, Git and GitHub, Nix and NixOS, networking,
 self-hosting, systems administration, and open-source contribution. Exercises
 should run on a learner’s own computer wherever possible.
