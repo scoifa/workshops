@@ -32,6 +32,9 @@ practice classifying sample addresses before running a local listener.
 Use [Restore one restic snapshot and verify it](restic-restore/README.md) to
 practice checking synthetic recovery evidence.
 
+Use [Try one tool in a pinned Nix shell](nix-shell/README.md) to
+check a temporary tool environment before working with the infrastructure flake.
+
 The workshop backlog covers Linux, Git and GitHub, Nix and NixOS, networking,
 self-hosting, systems administration, and open-source contribution. Exercises
 should run on a learner’s own computer wherever possible.
