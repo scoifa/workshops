@@ -5,6 +5,9 @@ Open educational resources and hands-on computing workshops maintained by
 collective. Start with the [local web server lab](https://github.com/scoifa/infra/blob/HEAD/docs/first-lab.md)
 or the [project publishing guide](https://scoifa.github.io/website/publish/).
 
+Use [Preview and publish a one-file website](one-file-website/README.md) to
+edit a sample project page, check it offline and optionally put it online.
+
 Use [Operate a service in SCOIFA Lab](scoifa-lab/README.md) to build a NixOS
 VM, diagnose a stopped web service, and test and roll back a configuration
 change in a disposable guest.
