@@ -8,6 +8,11 @@ or the [project publishing guide](https://scoifa.github.io/website/publish/).
 Use [Preview and publish a one-file website](one-file-website/README.md) to
 edit a sample project page, check it offline and optionally put it online.
 
+Use [Make and inspect two local Git commits](git-fundamentals/README.md) to
+practice staging, reading a diff and reviewing history. Then try
+[Open and update a first pull request](first-pull-request/README.md) in a
+practice repository.
+
 Use [Operate a service in SCOIFA Lab](scoifa-lab/README.md) to build a NixOS
 VM, diagnose a stopped web service, and test and roll back a configuration
 change in a disposable guest.
