@@ -5,6 +5,11 @@ Open educational resources and hands-on computing workshops maintained by
 collective. Start with the [local web server lab](https://github.com/scoifa/infra/blob/HEAD/docs/first-lab.md)
 or the [project publishing guide](https://scoifa.github.io/website/publish/).
 
+Use [Find and copy a note in a Linux terminal](linux-terminal/README.md) to
+practice paths and file commands. Then try
+[Read file permissions on two sample files](linux-permissions/README.md) to
+practice inspecting and changing file modes.
+
 Use [Preview and publish a one-file website](one-file-website/README.md) to
 edit a sample project page, check it offline and optionally put it online.
 
