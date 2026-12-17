@@ -60,4 +60,4 @@ In a shared training repository, leave other branches and PRs in place.
 
 - [Create a pull request](https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-a-pull-request)
 - [Edit files on GitHub](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files)
-- [Close a pull request](https://docs.github.com/en/pull-requests/how-tos/maintain-pull-requests/closing-a-pull-request)
+- [Close a pull request](https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/closing-a-pull-request)
