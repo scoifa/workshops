@@ -35,6 +35,9 @@ practice checking synthetic recovery evidence.
 Use [Try one tool in a pinned Nix shell](nix-shell/README.md) to
 check a temporary tool environment before working with the infrastructure flake.
 
+For live SCOIFA sessions, see the [Shaky Bot workshop commands](https://github.com/scoifa/discord/blob/main/docs/community.md). The [documentation hub](https://scoifa.github.io/website/docs/#workshops) links to
+self-paced exercises and operator guides.
+
 The workshop backlog covers Linux, Git and GitHub, Nix and NixOS, networking,
 self-hosting, systems administration, and open-source contribution. Exercises
 should run on a learner’s own computer wherever possible.
