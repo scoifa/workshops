@@ -10,4 +10,4 @@ permissions:
 
 jobs:
   security:
-    uses: scoifa/.github/.github/workflows/quality.yml@f075da534eddbd2a613707e5104d6f4d999461cd
+    uses: scoifa/.github/.github/workflows/quality.yml@00c6256ed49262ed5b1f2ff92bbe48d77e2c2e63
